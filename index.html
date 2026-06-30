@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 4 - Odd Even | Dubai 2027</title>
+</head>
+<body>
+    <h1>Day 4/122 - Odd Even Checker 💗</h1>
+    <h3>For Her | For Dubai 2027 | For IPO 2034</h3>
+    
+    <button onclick="checkNumber()">Number Check Kar</button>
+    <p id="result"></p>
+
+    <script>
+        // DAY 4 - 30 JUNE 2026
+        // MISSION: DUBAI 2027 | IPO 2034 | SHAADI 2035
+        // VARTUL - 17 SAAL KA FUTURE BILLIONAIRE
+        
+        function checkNumber() {
+            let number = prompt("Number daal bhai:");
+            number = Number(number);
+            
+            if(number % 2 == 0) {
+                document.getElementById("result").innerHTML = 
+                number + " Even hai ✅";
+            } else {
+                document.getElementById("result").innerHTML = 
+                number + " Odd hai ✅";
+            }
+        }
+        
+        // Test: 17 Odd, 18 Even, 2034 Even, 2035 Odd
+        console.log("Day 4 Done - 118 Left");
+        console.log("17 = Odd = Meri Age");
+        console.log("18 = Even = Dubai Age ✈️");
+        console.log("2034 = Even = IPO Year 🔔");
+        console.log("2035 = Odd = Shaadi Year 💍");
+    </script>
+</body>
+</html>
